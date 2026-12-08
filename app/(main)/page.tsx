@@ -122,6 +122,16 @@ const faqItems = [
   { q: 'Comment s\'inscrire ?', a: 'En ligne via HelloAsso ou en venant directement lors d\'une séance.' },
 ]
 
+const partenaires = [
+  { nom: 'Fédération Française des Échecs', logo: '/partenaires/ffe.png' },
+  { nom: 'Comité Départemental du Jeu d\'Échecs de Vendée', logo: '/partenaires/cdje85.png' },
+  { nom: 'Commune des Epesses', logo: '/partenaires/les-epesses.png' },
+  { nom: 'Intermarché Les Epesses', logo: '/partenaires/intermarche-les-epesses.png' },
+  { nom: 'Crédit Mutuel', logo: '/partenaires/credit-mutuel.png' },
+  { nom: 'École de conduite Adrien et David Pouet', logo: '/partenaires/auto-ecole-pouet.png' },
+  { nom: 'La Cambuz — cave et épicerie fine', logo: '/partenaires/la-cambuz.png' },
+]
+
 export default async function HomePage() {
   const horaires = await getHoraires()
 
@@ -370,6 +380,32 @@ export default async function HomePage() {
               </div>
             ))}
           </dl>
+        </div>
+      </section>
+
+      {/* Partenaires */}
+      <section className="py-16 bg-club-card">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-10">
+            <SectionHeader
+              label="Ils nous soutiennent"
+              title="Nos partenaires"
+              subtitle="Un grand merci à celles et ceux qui accompagnent le club au fil des saisons."
+              centered
+            />
+          </div>
+          <ul className="flex flex-wrap justify-center gap-4 sm:gap-6">
+            {partenaires.map((p) => (
+              <li
+                key={p.nom}
+                className="w-[calc(50%-0.5rem)] sm:w-48 h-28 bg-white rounded-xl border border-gray-200 shadow-sm p-4 flex items-center justify-center"
+              >
+                <div className="relative w-full h-full">
+                  <Image src={p.logo} alt={p.nom} title={p.nom} fill sizes="192px" className="object-contain" />
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
