@@ -2,7 +2,7 @@
 
 ## Présentation du club
 
-Club d'échecs affilié à la Fédération Française des Échecs (FFE), basé à la **Salle de la Colonne, Les Epesses (85590, Vendée)**. Moins de 30 licenciés, tous niveaux, dès 8 ans. Séances chaque **lundi et mercredi à 18h15**. Première séance offerte, sans inscription préalable.
+Club d'échecs affilié à la Fédération Française des Échecs (FFE), basé à la **Salle de la Colonne, Les Epesses (85590, Vendée)**. Moins de 30 licenciés, tous niveaux, dès 8 ans. Séances : **lundi 18h15–19h45** adultes (Salle de la Colonne), **mercredi 17h–20h** tous publics, accès libre (Salle Sainte-Marie), **vendredi 18h15–19h30** enfants débutants (Salle de la Colonne). Première séance offerte, sans inscription préalable.
 
 ## Stack technique
 

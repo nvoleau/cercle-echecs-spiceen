@@ -76,7 +76,7 @@ export default function Image() {
         >
           {[
             '📍 Les Epesses, Vendée (85590)',
-            '🗓 Lundi & Mercredi · 18h15',
+            '🗓 Lundi · Mercredi · Vendredi',
             '🎁 1ère séance offerte',
           ].map((item) => (
             <div

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | Cercle d\'Échecs Spicéen',
   },
   description:
-    'Club d\'échecs affilié à la FFE aux Epesses (Vendée, 85590). Cours, compétitions et séances conviviales pour tous les niveaux dès 8 ans. Séances lundi et mercredi à 18h15. Première séance offerte.',
+    'Club d\'échecs affilié à la FFE aux Epesses (Vendée, 85590). Cours, compétitions et séances conviviales pour tous les niveaux dès 8 ans. Séances adultes le lundi, tous publics le mercredi (accès libre), enfants débutants le vendredi. Première séance offerte.',
   keywords: [
     'échecs', 'club échecs', 'Les Epesses', 'Vendée', '85590', 'FFE',
     'cours échecs', 'compétition échecs', 'tournoi échecs Vendée',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: 'Cercle d\'Échecs Spicéen',
     title: 'Cercle d\'Échecs Spicéen — Club d\'échecs aux Epesses, Vendée',
     description:
-      'Club d\'échecs affilié à la FFE aux Epesses (Vendée). Séances lundi et mercredi à 18h15. Tous niveaux, dès 8 ans. Première séance offerte.',
+      'Club d\'échecs affilié à la FFE aux Epesses (Vendée). Séances le lundi, le mercredi et le vendredi. Tous niveaux, dès 8 ans. Première séance offerte.',
     images: [
       {
         url: '/opengraph-image',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Cercle d\'Échecs Spicéen — Club d\'échecs aux Epesses, Vendée',
     description:
-      'Club d\'échecs affilié à la FFE aux Epesses (Vendée). Séances lundi et mercredi à 18h15. Tous niveaux, dès 8 ans.',
+      'Club d\'échecs affilié à la FFE aux Epesses (Vendée). Séances le lundi, le mercredi et le vendredi. Tous niveaux, dès 8 ans.',
     images: ['/opengraph-image'],
   },
   robots: { index: true, follow: true },
@@ -104,13 +104,19 @@ const jsonLd = {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: 'Monday',
       opens: '18:15',
-      closes: '20:15',
+      closes: '19:45',
     },
     {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: 'Wednesday',
+      opens: '17:00',
+      closes: '20:00',
+    },
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: 'Friday',
       opens: '18:15',
-      closes: '20:15',
+      closes: '19:30',
     },
   ],
   sameAs: [
