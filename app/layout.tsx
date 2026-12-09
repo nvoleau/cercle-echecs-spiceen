@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | Cercle d\'Échecs Spicéen',
   },
   description:
-    'Club d\'échecs affilié à la FFE aux Epesses (Vendée, 85590). Cours, compétitions et séances conviviales pour tous les niveaux dès 5 ans. Séances adultes le lundi, tous publics le mercredi (accès libre), enfants débutants le vendredi. Première séance offerte.',
+    'Club d\'échecs affilié à la FFE aux Epesses (Vendée, 85590). Cours, compétitions et séances conviviales pour tous les niveaux dès 5 ans. Séances adultes le lundi, tous publics le mercredi (accès libre), enfants et débutants le vendredi. Première séance offerte.',
   keywords: [
     'échecs', 'club échecs', 'Les Epesses', 'Vendée', '85590', 'FFE',
     'cours échecs', 'compétition échecs', 'tournoi échecs Vendée',
@@ -110,7 +110,7 @@ const jsonLd = {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: 'Wednesday',
       opens: '17:00',
-      closes: '20:00',
+      closes: '19:45',
     },
     {
       '@type': 'OpeningHoursSpecification',

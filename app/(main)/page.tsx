@@ -17,7 +17,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://echecs-lesepesses.f
 export const metadata: Metadata = {
   title: 'Club d\'échecs aux Epesses, Vendée — Cercle d\'Échecs Spicéen',
   description:
-    'Bienvenue au Cercle d\'Échecs Spicéen, club d\'échecs affilié FFE aux Epesses (Vendée, 85590). Séances adultes le lundi, tous publics le mercredi (accès libre), enfants débutants le vendredi. Première séance offerte, dès 5 ans.',
+    'Bienvenue au Cercle d\'Échecs Spicéen, club d\'échecs affilié FFE aux Epesses (Vendée, 85590). Séances adultes le lundi, tous publics le mercredi (accès libre), enfants et débutants le vendredi. Première séance offerte, dès 5 ans.',
   alternates: {
     canonical: siteUrl,
   },
@@ -77,7 +77,7 @@ const faqJsonLd = {
       name: 'Quels sont les horaires des séances d\'échecs ?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Lundi de 18h15 à 19h45 : séance adultes (Salle de la Colonne). Mercredi de 17h à 20h : séance ouverte à tous, arrivée et départ libres (Salle Sainte-Marie). Vendredi de 18h15 à 19h30 : cours pour enfants débutants (Salle de la Colonne). Toutes les séances ont lieu aux Epesses (Vendée).',
+        text: 'Lundi de 18h15 à 19h45 : séance adultes (Salle de la Colonne). Mercredi de 17h à 19h45 : séance ouverte à tous, arrivée et départ libres (Salle Sainte-Marie). Vendredi de 18h15 à 19h30 : cours pour enfants et débutants (Salle de la Colonne). Toutes les séances ont lieu aux Epesses (Vendée).',
       },
     },
     {
@@ -116,7 +116,7 @@ const faqJsonLd = {
 }
 
 const faqItems = [
-  { q: 'Quand ont lieu les séances ?', a: 'Lundi 18h15–19h45 pour les adultes, mercredi 17h–20h pour tous (arrivée et départ libres), vendredi 18h15–19h30 pour les enfants débutants.' },
+  { q: 'Quand ont lieu les séances ?', a: 'Lundi 18h15–19h45 pour les adultes, mercredi 17h–19h45 pour tous (arrivée et départ libres), vendredi 18h15–19h30 pour les enfants et débutants.' },
   { q: 'À partir de quel âge ?', a: 'Dès 5 ans, tous niveaux — débutants comme joueurs classés.' },
   { q: 'La première séance est-elle payante ?', a: 'Non, la première séance est offerte, sans inscription préalable.' },
   { q: 'Comment s\'inscrire ?', a: 'En ligne via HelloAsso ou en venant directement lors d\'une séance.' },
@@ -181,7 +181,7 @@ export default async function HomePage() {
             Convivial par nature, ambitieux par passion !
           </p>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
-            Club d&apos;échecs affilié à la FFE, aux Epesses (Vendée). Séances adultes le lundi, ouvertes à tous le mercredi en accès libre, et cours pour enfants débutants le vendredi.
+            Club d&apos;échecs affilié à la FFE, aux Epesses (Vendée). Séances adultes le lundi, ouvertes à tous le mercredi en accès libre, et cours pour enfants et débutants le vendredi.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact" className="px-8 py-4 bg-club-gold text-white font-semibold rounded-lg hover:bg-amber-600 transition-colors text-base">
