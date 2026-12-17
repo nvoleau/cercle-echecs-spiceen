@@ -75,6 +75,8 @@ export default function SoutenirLeClubPage() {
               <video
                 className="block w-full max-h-[70vh] object-contain"
                 controls
+                autoPlay
+                muted
                 playsInline
                 preload="metadata"
                 aria-label="Vidéo de présentation de la campagne de dons du Cercle d’Échecs Spicéen"
@@ -83,6 +85,9 @@ export default function SoutenirLeClubPage() {
                 Votre navigateur ne peut pas lire cette vidéo. Vous pouvez tout de même
                 découvrir la campagne et faire un don sur HelloAsso.
               </video>
+              <p className="px-4 py-2 text-center text-xs text-gray-300">
+                La vidéo démarre sans son. Vous pouvez l’activer avec les commandes du lecteur.
+              </p>
             </div>
           </div>
         </div>
