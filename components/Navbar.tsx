@@ -8,10 +8,10 @@ import { Menu, X } from 'lucide-react'
 
 const links = [
   { href: '/', label: 'Accueil' },
-  { href: '/soutenir-le-club', label: 'Faire un don' },
   { href: '/evenements', label: 'Événements' },
   { href: '/competitions', label: 'Compétitions' },
   { href: '/blog', label: 'Blog' },
+  { href: '/soutenir-le-club', label: 'Faire un don' },
   { href: '/contact', label: 'Contact' },
 ]
 
@@ -66,7 +66,7 @@ export default function Navbar() {
                   aria-current={active ? 'page' : undefined}
                   className={`px-4 py-2 text-sm font-medium transition-colors rounded-sm ${
                     link.href === '/soutenir-le-club'
-                      ? 'bg-club-gold text-white hover:bg-amber-600'
+                      ? 'whitespace-nowrap px-3 bg-club-gold text-white hover:bg-amber-600'
                       : active
                         ? 'text-club-gold border-b-2 border-club-gold'
                         : 'text-gray-300 hover:text-white'

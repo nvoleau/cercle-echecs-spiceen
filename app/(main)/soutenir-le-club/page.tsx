@@ -101,8 +101,8 @@ export default function SoutenirLeClubPage() {
               <p className="text-club-gray leading-relaxed mb-6">
                 Après deux tournois non homologués ayant réuni 32 puis 46 participants, le
                 club a organisé son premier tournoi homologué : 57 joueurs et 8 clubs
-                vendéens étaient au rendez-vous. Le Cercle intervient également dans deux
-                écoles et a déjà formé un arbitre et un animateur pour accompagner son
+                vendéens étaient au rendez-vous. Le Cercle intervient également dans une
+                école et a déjà formé un arbitre et un animateur pour accompagner son
                 développement.
               </p>
               <p className="text-club-gray leading-relaxed">
