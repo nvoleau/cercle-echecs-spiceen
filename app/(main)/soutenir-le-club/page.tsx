@@ -88,6 +88,10 @@ export default function SoutenirLeClubPage() {
               <p className="px-4 py-2 text-center text-xs text-gray-300">
                 La vidéo démarre sans son. Vous pouvez l’activer avec les commandes du lecteur.
               </p>
+              <p className="px-4 pb-3 text-center text-xs text-gray-400">
+                Musique : <a href="https://www.silvermansound.com/free-music/moments" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white">« Moments » de Shane Ivers</a>
+                {' '}— <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white">licence CC BY 4.0</a>.
+              </p>
             </div>
           </div>
         </div>
