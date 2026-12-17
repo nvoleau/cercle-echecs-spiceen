@@ -8,6 +8,7 @@ import { Menu, X } from 'lucide-react'
 
 const links = [
   { href: '/', label: 'Accueil' },
+  { href: '/soutenir-le-club', label: 'Faire un don' },
   { href: '/evenements', label: 'Événements' },
   { href: '/competitions', label: 'Compétitions' },
   { href: '/blog', label: 'Blog' },
@@ -62,10 +63,13 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  aria-current={active ? 'page' : undefined}
                   className={`px-4 py-2 text-sm font-medium transition-colors rounded-sm ${
-                    active
-                      ? 'text-club-gold border-b-2 border-club-gold'
-                      : 'text-gray-300 hover:text-white'
+                    link.href === '/soutenir-le-club'
+                      ? 'bg-club-gold text-white hover:bg-amber-600'
+                      : active
+                        ? 'text-club-gold border-b-2 border-club-gold'
+                        : 'text-gray-300 hover:text-white'
                   }`}
                 >
                   {link.label}
@@ -132,10 +136,13 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
+                  aria-current={active ? 'page' : undefined}
                   className={`block px-3 py-3 text-sm font-medium rounded transition-colors ${
-                    active
-                      ? 'text-club-gold bg-white/5'
-                      : 'text-gray-300 hover:text-white hover:bg-white/5'
+                    link.href === '/soutenir-le-club'
+                      ? 'bg-club-gold text-white hover:bg-amber-600 text-center'
+                      : active
+                        ? 'text-club-gold bg-white/5'
+                        : 'text-gray-300 hover:text-white hover:bg-white/5'
                   }`}
                 >
                   {link.label}

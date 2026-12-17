@@ -194,6 +194,27 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* Campagne de dons */}
+      <section className="bg-amber-50 border-b border-amber-100 py-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div>
+            <p className="text-club-gold text-xs font-semibold tracking-[0.2em] uppercase mb-2">Campagne de dons</p>
+            <h2 className="font-serif text-2xl font-bold text-club-dark mb-2">
+              Aidez le club à franchir un nouveau cap !
+            </h2>
+            <p className="text-club-gray text-sm">
+              Objectif : 3 400 € pour développer les échecs aux Epesses et dans le Bocage vendéen.
+            </p>
+          </div>
+          <Link
+            href="/soutenir-le-club"
+            className="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 bg-club-gold text-white font-semibold rounded-lg hover:bg-amber-600 transition-colors"
+          >
+            Découvrir la campagne <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+        </div>
+      </section>
+
       {/* Notre club */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -57,6 +57,7 @@ export default function Footer() {
             <ul className="flex flex-col gap-2 text-sm">
               {[
                 { href: '/', label: 'Accueil' },
+                { href: '/soutenir-le-club', label: 'Soutenir le club' },
                 { href: '/evenements', label: 'Événements' },
                 { href: '/competitions', label: 'Compétitions' },
                 { href: '/contact', label: 'Contact & Inscription' },
